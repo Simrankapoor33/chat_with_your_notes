@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What does RAG stand for?",
+    "expected_keywords": ["Retrieval-Augmented Generation"]
+  },
+  {
+    "question": "What are the steps of how RAG works?",
+    "expected_keywords": ["Load", "Split", "Embedding", "Vector database", "Retrieve", "LLM"]
+  },
+  {
+    "question": "Which embedding model does this project use?",
+    "expected_keywords": ["all-MiniLM-L6-v2", "384-dimensional"]
+  },
+  {
+    "question": "What vector database is used?",
+    "expected_keywords": ["FAISS"]
+  },
+  {
+    "question": "What file types can be uploaded?",
+    "expected_keywords": [".txt", ".pdf"]
+  },
+  {
+    "question": "What is a good starting chunk size?",
+    "expected_keywords": ["500", "50"]
+  }
+]
