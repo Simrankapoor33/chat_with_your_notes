@@ -6,17 +6,10 @@ A split-screen Retrieval-Augmented Generation (RAG) workspace built with **Strea
 
 ## 🎥 Demo
 
-<!-- 
-  HOW TO ADD YOUR VIDEO ON GITHUB:
-  1. Open your repository's README.md in the GitHub editor.
-  2. Drag and drop your .mp4 / .mov video file directly into the editor below.
-  3. GitHub will automatically upload it and generate a link that renders as an inline video player!
-  (Alternatively, if you host the video in your repo, replace the line below with a link or GIF.)
--->
 
-https://github.com/user-attachments/assets/your-video-link-here
 
-> *Tip: Once you drag and drop your video into GitHub's README editor, delete the placeholder URL above and keep the link GitHub generates.*
+https://github.com/user-attachments/assets/43dfad1a-f5ae-4566-a135-ea32f3ea1c05
+
 
 ---
 
