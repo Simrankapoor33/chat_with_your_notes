@@ -5,6 +5,7 @@ A split-screen Retrieval-Augmented Generation (RAG) workspace built with **Strea
 ---
 
 ## 🎥 Demo
+youtube video link : https://youtu.be/TKHNuakCYxE
 
 
 
